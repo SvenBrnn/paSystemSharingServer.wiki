@@ -19,7 +19,7 @@
 1. clone the repo with `git clone https://github.com/SvenBrnn/paSystemSharingServer`
 2. modify the file `config/env/local.js`
 3. commit your changes
-4. login to heroku with 'heroku login'
+4. login to heroku with `heroku login`
 5. create an app with `heroku apps:create pa-system-share-app`
 6. add the database with `heroku addons:add mongohq` (you will need valid credit card in your heroku account to add addons even if they are free)
 7. Push your app to heroku with `git push heroku master`
