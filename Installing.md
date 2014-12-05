@@ -20,7 +20,7 @@
 2. modify the file `config/env/local.js`
 3. commit your changes
 4. login to heroku with `heroku login`
-5. create an app with `heroku apps:create pa-system-share-app`
+5. create an app with `heroku apps:create pa-system-share-app` (Replace "pa-system-share-app" wish your app name)
 6. add the database with `heroku addons:add mongohq` (you will need valid credit card in your heroku account to add addons even if they are free)
 7. Push your app to heroku with `git push heroku master`
 After your app is build the console will show you where your app was deployed
