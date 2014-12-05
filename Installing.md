@@ -23,4 +23,5 @@
 5. create an app with `heroku apps:create pa-system-share-app` (replace "pa-system-share-app" with your app name)
 6. add the database with `heroku addons:add mongohq` (you will need valid credit card in your heroku account to add addons even if they are free)
 7. push your app to heroku with `git push heroku master`
+
 After your app is build the console will show you where your app was deployed
