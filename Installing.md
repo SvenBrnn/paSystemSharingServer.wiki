@@ -3,6 +3,7 @@
 ### Requirements:
 * Node.js
 * MongoDB
+
 ### Installation
 1. clone the repo with `git clone https://github.com/SvenBrnn/paSystemSharingServer`
 2. modify the file `config/env/local.js`
