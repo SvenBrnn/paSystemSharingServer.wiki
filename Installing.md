@@ -17,7 +17,7 @@
 
 ### Initializing heroku app
 1. clone the repo with `git clone https://github.com/SvenBrnn/paSystemSharingServer`
-2. modify the file `config/env/local.js`
+2. modify the file `config/env/heroku.js`
 3. commit your changes
 4. login to heroku with `heroku login`
 5. create an app with `heroku apps:create pa-system-share-app` (replace "pa-system-share-app" with your app name)
